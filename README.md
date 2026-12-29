@@ -6,7 +6,6 @@
 
 <p align="center">
   Curso <strong>Engenharia de Software na UNIALFA</strong>, em Goiânia, e trabalho com <strong>suporte a ERP</strong>.<br>
-  No dia a dia, ajudo os usuários do sistema e escrevo consultas em <strong>Oracle SQL</strong> para conferir vendas, devoluções e cálculos de comissão.
 </p>
 
 <p align="center">
