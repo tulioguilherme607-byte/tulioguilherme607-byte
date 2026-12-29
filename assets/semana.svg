@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="226" viewBox="0 0 380 226" role="img" aria-labelledby="title desc">
+<title id="title">Commits por dia da semana | Jan 2026 – dez 2026  ·  Brasília</title><desc id="desc">Seg 7, Ter 9, Qua 0, Qui 0, Sex 3, Sáb 8, Dom 0</desc>
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#07152c"/><stop offset="1" stop-color="#0c203a"/></linearGradient>
+<linearGradient id="area" x2="0" y2="1"><stop stop-color="#70b6ff" stop-opacity=".48"/><stop offset="1" stop-color="#468ee6" stop-opacity=".03"/></linearGradient>
+<linearGradient id="bar" x2="0" y2="1"><stop stop-color="#96d1ff"/><stop offset="1" stop-color="#35609e"/></linearGradient>
+</defs>
+<rect x=".75" y=".75" width="378.5" height="224.5" rx="15" fill="url(#sky)" stroke="#365277" stroke-width="1.5"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="20" y="30" font-size="17" font-weight="700" text-anchor="start" fill="#f6f8ff">Commits por dia da semana</text>
+<text x="20" y="51" font-size="13" font-weight="500" text-anchor="start" fill="#b5c9e5">Jan 2026 – dez 2026  ·  Brasília</text>
+<circle cx="265" cy="18" r="0.8" fill="#cedfff"/>
+<circle cx="282" cy="40" r="1.1" fill="#cedfff"/>
+<circle cx="310" cy="11" r="1" fill="#cedfff"/>
+<circle cx="363" cy="46" r="0.8" fill="#cedfff"/>
+<circle cx="307" cy="53" r="0.6" fill="#cedfff"/>
+<circle cx="354" cy="14" r="0.8" fill="#cedfff"/>
+<g transform="translate(353 24) rotate(-10)"><path d="M-64 0L-7 -1V1Z" fill="#ffd28c"/><path d="M8 0L-6 -3L-3 0L-6 3Z" fill="#dfeaff"/></g>
+<g transform="translate(326 38) rotate(-10)"><path d="M-64 0L-7 -1V1Z" fill="#ffd28c"/><path d="M8 0L-6 -3L-3 0L-6 3Z" fill="#dfeaff"/></g>
+<g transform="translate(360 45) rotate(-10)"><path d="M-64 0L-7 -1V1Z" fill="#ffd28c"/><path d="M8 0L-6 -3L-3 0L-6 3Z" fill="#dfeaff"/></g>
+<rect x="29" y="105.2" width="28" height="77.8" rx="4" fill="url(#bar)"/>
+<text x="43" y="97.2" font-size="13" font-weight="700" text-anchor="middle" fill="#83c4ff">7</text>
+<text x="43" y="205" font-size="12" font-weight="500" text-anchor="middle" fill="#b5c9e5">Seg</text>
+<rect x="78" y="83.0" width="28" height="100.0" rx="4" fill="#ffd28c"/>
+<text x="92" y="75.0" font-size="13" font-weight="700" text-anchor="middle" fill="#ffd28c">9</text>
+<text x="92" y="205" font-size="12" font-weight="500" text-anchor="middle" fill="#b5c9e5">Ter</text>
+<text x="141" y="175.0" font-size="13" font-weight="700" text-anchor="middle" fill="#b5c9e5">0</text>
+<text x="141" y="205" font-size="12" font-weight="500" text-anchor="middle" fill="#b5c9e5">Qua</text>
+<text x="190" y="175.0" font-size="13" font-weight="700" text-anchor="middle" fill="#b5c9e5">0</text>
+<text x="190" y="205" font-size="12" font-weight="500" text-anchor="middle" fill="#b5c9e5">Qui</text>
+<rect x="225" y="149.7" width="28" height="33.3" rx="4" fill="url(#bar)"/>
+<text x="239" y="141.7" font-size="13" font-weight="700" text-anchor="middle" fill="#83c4ff">3</text>
+<text x="239" y="205" font-size="12" font-weight="500" text-anchor="middle" fill="#b5c9e5">Sex</text>
+<rect x="274" y="94.1" width="28" height="88.9" rx="4" fill="url(#bar)"/>
+<text x="288" y="86.1" font-size="13" font-weight="700" text-anchor="middle" fill="#83c4ff">8</text>
+<text x="288" y="205" font-size="12" font-weight="500" text-anchor="middle" fill="#b5c9e5">Sáb</text>
+<text x="337" y="175.0" font-size="13" font-weight="700" text-anchor="middle" fill="#b5c9e5">0</text>
+<text x="337" y="205" font-size="12" font-weight="500" text-anchor="middle" fill="#b5c9e5">Dom</text>
+<path d="M19 184H361" stroke="#385476"/>
+</g></svg>

@@ -37,3 +37,12 @@
   <img src="./assets/stack/linux.svg" alt="Linux" width="84">
   <img src="./assets/stack/windows11.svg" alt="Windows" width="84">
 </p>
+
+<h2 align="center">Atividade no GitHub</h2>
+
+<p align="center">
+  <img src="./assets/commits.svg" alt="Total acumulado de commits por mês nos últimos 12 meses" width="380">
+  <img src="./assets/semana.svg" alt="Commits por dia da semana nos últimos 12 meses, no horário de Brasília" width="380">
+</p>
+
+<p align="center"><sub>Meus commits na branch principal dos meus repositórios públicos, exceto forks. Dados até 29 de dezembro de 2026.</sub></p>
