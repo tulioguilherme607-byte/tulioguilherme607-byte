@@ -1,51 +1,40 @@
-![Tulio Guilherme — Back-end, Python e SQL · Goiânia, Brasil](./assets/tulio.svg)
+<p align="center">
+  <img src="./assets/noite.webp" alt="Ilustração em pixel art de um programador e um gato junto à janela, com a cidade de Goiânia ao anoitecer" width="100%">
+</p>
 
-[**LinkedIn**](https://www.linkedin.com/in/tulio-guilherme-6a26813b0/) · [E-mail](mailto:tulioguilherme607@gmail.com) · [Portfólio](https://github.com/tulioguilherme607-byte/portfolio) · [Instagram](https://www.instagram.com/tulioo.guilherme/)
+<h2 align="center">Oi, eu sou o Tulio 👋</h2>
 
-Estudo **Engenharia de Software na UNIALFA** e trabalho com suporte a sistemas ERP. Quando uma comissão sai diferente do esperado, uso **Oracle SQL** para rastrear a venda, conferir as devoluções e identificar qual regra definiu o valor.
+<p align="center">
+  Curso <strong>Engenharia de Software na UNIALFA</strong>, em Goiânia, e trabalho com <strong>suporte a ERP</strong>.<br>
+  No dia a dia, ajudo os usuários do sistema e escrevo consultas em <strong>Oracle SQL</strong> para conferir vendas, devoluções e cálculos de comissão.
+</p>
 
-Meu próximo passo é o **back-end com Python e PostgreSQL**. Quero usar essa base para trabalhar com engenharia de IA.
+<p align="center">
+  <a href="https://www.linkedin.com/in/tulio-guilherme-6a26813b0/"><img src="./assets/links/linkedin.svg" alt="LinkedIn" width="126"></a>
+  <a href="mailto:tulioguilherme607@gmail.com"><img src="./assets/links/email.svg" alt="E-mail" width="126"></a>
+  <a href="https://github.com/tulioguilherme607-byte/portfolio"><img src="./assets/links/portfolio.svg" alt="Portfólio" width="126"></a>
+  <a href="https://www.instagram.com/tulioo.guilherme/"><img src="./assets/links/instagram.svg" alt="Instagram" width="126"></a>
+</p>
 
-### SQL na prática
+<h2 align="center">Linguagens e bancos de dados</h2>
 
-**Como uma venda de R&#36;&nbsp;1.000 vira R&#36;&nbsp;1.850 em um relatório?**
+<p align="center">
+  <img src="./assets/stack/python.svg" alt="Python" width="84">
+  <img src="./assets/stack/java.svg" alt="Java" width="84">
+  <img src="./assets/stack/html5.svg" alt="HTML5" width="84">
+  <img src="./assets/stack/css3.svg" alt="CSS3" width="84">
+  <img src="./assets/stack/oracle.svg" alt="Oracle SQL" width="84">
+  <img src="./assets/stack/postgresql.svg" alt="PostgreSQL" width="84">
+  <img src="./assets/stack/mysql.svg" alt="MySQL" width="84">
+</p>
 
-Imagine duas devoluções, uma de R&#36;&nbsp;100 e outra de R&#36;&nbsp;50. O valor líquido deveria ser **R&#36;&nbsp;850**. O erro está na forma como a consulta junta as tabelas.
+<h2 align="center">Ferramentas e sistemas</h2>
 
-<details>
-<summary><b>Ver a consulta corrigida</b></summary>
-
-Um `JOIN` direto repete o valor da venda em cada linha de devolução. Se o relatório somar essas linhas, ele vai calcular `(1000 − 100) + (1000 − 50)`.
-
-A solução é somar as devoluções **por venda** antes do `JOIN`. O exemplo abaixo usa dados fictícios e pode ser executado no PostgreSQL ou no SQLite.
-
-```sql
-WITH vendas (id, valor) AS (
-    VALUES (1, 1000), (2, 400)
-),
-devolucoes (venda_id, valor) AS (
-    VALUES (1, 100), (1, 50)
-),
-por_venda AS (
-    SELECT venda_id, SUM(valor) AS total
-    FROM devolucoes
-    GROUP BY venda_id
-)
-SELECT v.id, v.valor - COALESCE(d.total, 0) AS liquido
-FROM vendas v
-LEFT JOIN por_venda d ON d.venda_id = v.id
-ORDER BY v.id;
-```
-
-A primeira venda retorna **R&#36;&nbsp;850**. A segunda, sem devoluções, mantém os **R&#36;&nbsp;400** graças ao `LEFT JOIN` e ao `COALESCE`.
-
-</details>
-
-<details>
-<summary>About me in English</summary>
-
-I'm a Software Engineering student at UNIALFA in Goiânia, Brazil. I work in ERP support, where I use Oracle SQL to investigate commission discrepancies and trace how returns affect payouts.
-
-I'm studying Python and PostgreSQL to move into back-end development. My long-term goal is to work in AI engineering.
-
-</details>
+<p align="center">
+  <img src="./assets/stack/git.svg" alt="Git" width="84">
+  <img src="./assets/stack/github.svg" alt="GitHub" width="84">
+  <img src="./assets/stack/vscode.svg" alt="VS Code" width="84">
+  <img src="./assets/stack/intellij.svg" alt="IntelliJ IDEA" width="84">
+  <img src="./assets/stack/linux.svg" alt="Linux" width="84">
+  <img src="./assets/stack/windows11.svg" alt="Windows" width="84">
+</p>
