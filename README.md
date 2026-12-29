@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/noite.webp" alt="Ilustração em pixel art de um programador e um gato junto à janela, com a cidade de Goiânia ao anoitecer" width="100%">
+  <img src="./assets/robo-noite.webp" alt="Robô sentado na borda de um cânion sob um céu estrelado, com a lua crescente e o horizonte alaranjado" width="100%">
 </p>
 
 <h2 align="center">Oi, eu sou o Tulio 👋</h2>
