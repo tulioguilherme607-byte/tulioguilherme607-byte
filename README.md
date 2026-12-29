@@ -38,6 +38,14 @@
   <img src="./assets/stack/windows11.svg" alt="Windows" width="84">
 </p>
 
+<h2 align="center">Documentação e organização</h2>
+
+<p align="center">
+  <img src="./assets/stack/notion.svg" alt="Notion" width="84">
+  <img src="./assets/stack/obsidian.svg" alt="Obsidian" width="84">
+  <img src="./assets/stack/markdown.svg" alt="Markdown" width="84">
+</p>
+
 <h2 align="center">Atividade no GitHub</h2>
 
 <p align="center">
